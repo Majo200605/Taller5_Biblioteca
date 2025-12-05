@@ -89,7 +89,7 @@ void buscarLibro(Libro *libros, int contador) {
 
     for (int i = 0; i < contador; i++) {
         if (libros[i].id == atoi(entrada) || strcasecmp(libros[i].titulo, entrada) == 0) {
-            printf("\n📖 Libro encontrado:\n");
+            printf("\nLibro encontrado:\n");
             printf("ID: %d\nTitulo: %s\nAutor: %s\nAño: %d\nEstado: %s\n",
                    libros[i].id, libros[i].titulo, libros[i].autor, libros[i].anio, libros[i].estado);
             return;
